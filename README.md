@@ -1,0 +1,1 @@
+# focus-detercator-6.0
